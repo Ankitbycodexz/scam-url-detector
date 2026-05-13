@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scam URL Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Scam URL Detector</h1>
+            <p>AI se check karo link real hai ya fake</p>
+        </div>
+        
+        <div class="input-wrapper">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+            <input type="text" id="urlInput" placeholder="https://suspicious-link.com">
+        </div>
+        
+        <button id="checkBtn" onclick="checkURL()">Scan Now</button>
+        <div id="result"></div>
+
+        <div class="footer">
+            100% accurate nahi hai. Khud bhi dhyan rakho.
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
